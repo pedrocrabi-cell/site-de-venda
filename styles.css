@@ -1,0 +1,208 @@
+/* Importação de fontes (Opcional) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #ff5722; /* Cor de destaque (Laranja similar a Shopee) */
+    --secondary-color: #f8f8f8;
+    --text-color: #333;
+    --light-text: #666;
+    --border-color: #eee;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 4px;
+    padding: 5px;
+    width: 50%;
+}
+
+nav input {
+    border: none;
+    padding: 8px;
+    width: 90%;
+    outline: none;
+}
+
+nav button {
+    background-color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    color: var(--primary-color);
+}
+
+.header-icons i {
+    color: white;
+    font-size: 1.5em;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+/* Main Content */
+main {
+    display: flex;
+    padding: 20px 0;
+}
+
+.sidebar {
+    width: 20%;
+    padding-right: 20px;
+}
+
+.sidebar h2 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 5px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: var(--light-text);
+    display: block;
+    padding: 8px 0;
+    transition: color 0.3s;
+}
+
+.sidebar ul li a:hover {
+    color: var(--primary-color);
+}
+
+.product-grid {
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.product-grid h2 {
+    grid-column: 1 / -1; /* Ocupa toda a largura */
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+/* Product Card */
+.product-card {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.product-info {
+    padding: 10px;
+}
+
+.product-name {
+    font-size: 1em;
+    font-weight: 400;
+    margin-bottom: 5px;
+    height: 40px; /* Para manter o alinhamento */
+    overflow: hidden;
+}
+
+.product-price {
+    color: var(--primary-color);
+    font-size: 1.2em;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.product-rating {
+    color: gold;
+    font-size: 0.8em;
+    margin-bottom: 10px;
+}
+
+.product-rating span {
+    color: var(--light-text);
+    margin-left: 5px;
+    font-size: 0.9em;
+}
+
+.product-rating i.far {
+    color: var(--border-color); /* Estrela vazia */
+}
+
+.buy-button {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: 700;
+}
+
+.buy-button:hover {
+    background-color: #e64a19; /* Laranja mais escuro */
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
